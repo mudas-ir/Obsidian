@@ -7,6 +7,12 @@
     
 2.   **Power Rating (Wattage)**
     1. Indicates how much **power** the resistor can safely dissipate as **heat**. Common ratings: 1/16W, 1/8W, 1/4W, 1/2W, 1W, 2W, 5W.
+       For example:
+		If a resistor has a rating of 1/4 W, it means:
+		- It is designed to dissipate up to 0.25 watts of power under specified conditions.
+		- If it dissipates more power than it can safely handle, it may become excessively hot.
+		- It may get damaged, burn, or stop working correctly.
+		Important: Wattage does not tell us how much power the resistor always consumes. It tells us how much power it is designed to handle safely.
     2. It depends on 
         1. Physical size
         2. Material & construction (thick film, thin film, metal strip)
