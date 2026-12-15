@@ -1,0 +1,1 @@
+Hi in this folder im going to write notes from EWSkills, I'm writing only those topics which i have Doubt or felt difficult for me or which i was not aware of or those topics which i studied for the first time.
