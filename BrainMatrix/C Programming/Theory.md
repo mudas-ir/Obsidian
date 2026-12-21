@@ -26,33 +26,31 @@ Let's understand each one with programs.
 This is the default storage class for local variables.
 
 ### Example
-
 c
+```
+#include <stdio.h>
 
+int main()
+{
+    auto int a = 10;
+    printf("%d", a);
+    return 0;
+}
+```
 
 Output:
-
 text
-
 ```
 10
 ```
-
 Here:
-
 - `auto` means automatic local variable.
-    
 - Scope: Block scope.
-    
 - Lifetime: Until execution leaves the block.
-    
 - Default value: Indeterminate (not automatically zero).
-    
 - Storage duration: Automatic.
-    
 
 Important interview point:
-
 You don't need to write `auto` explicitly. Local variables declared without a storage class specifier are automatic by default.
 
 c
@@ -88,17 +86,11 @@ text
 Important properties:
 
 - Scope: Block scope.
-    
 - Lifetime: Until the block execution ends.
-    
 - Default value: Indeterminate.
-    
 - Storage duration: Automatic.
-    
 - Compiler may ignore the register suggestion.
-    
 - You cannot apply the unary address-of operator (`&`) to a variable declared with `register`.
-    
 
 ### Interview question: Why can't we use `&` with register variables?
 
@@ -130,9 +122,7 @@ The `static` keyword is one of the most frequently asked C interview topics.
 It has two important uses:
 
 1. Static local variables.
-    
 2. Static global variables.
-    
 
 Let's understand both separately.
 
