@@ -169,7 +169,6 @@ Look at this comparison:
 | Lifetime                     | Until block exits | Entire program execution |
 | Default initial value        | Indeterminate     | Zero                     |
 | Retains value between calls? | No                | Yes                      |
-|                              |                   |                          |
 
 ### Interview question: What is the difference between a local variable and a static local variable?
 
