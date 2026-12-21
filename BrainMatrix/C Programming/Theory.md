@@ -163,12 +163,13 @@ But when we declare a local variable as `static`:
 
 Look at this comparison:
 
-|Property|Normal local|Static local|
-|---|---|---|
-|Scope|Block|Block|
-|Lifetime|Until block exits|Entire program execution|
-|Default initial value|Indeterminate|Zero|
-|Retains value between calls?|No|Yes|
+| Property                     | Normal local      | Static local             |
+| ---------------------------- | ----------------- | ------------------------ |
+| Scope                        | Block             | Block                    |
+| Lifetime                     | Until block exits | Entire program execution |
+| Default initial value        | Indeterminate     | Zero                     |
+| Retains value between calls? | No                | Yes                      |
+|                              |                   |                          |
 
 ### Interview question: What is the difference between a local variable and a static local variable?
 
