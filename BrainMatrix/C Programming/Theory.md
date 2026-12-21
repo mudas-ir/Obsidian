@@ -29,6 +29,7 @@ This is the default storage class for local variables.
 
 c
 
+
 Output:
 
 text
