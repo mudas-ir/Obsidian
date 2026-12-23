@@ -1,30 +1,24 @@
 # C Storage Classes
 # 1. What are Storage Classes in C?
 
-Storage classes in C define the scope, lifetime, visibility, and storage behavior of variables and functions.
+Storage classes define the **lifetime**, **visibility**, and **memory location** of variables.
 
-In simple words, storage classes tell us:
+There are four main storage class specifiers in C:
 
-1. Scope: Where can I access the variable?
-2. Lifetime: How long will the variable exist?
-3. Linkage: Can other files access the same variable or function through its name?
-4. Storage duration: How long does the object's storage exist?
+| Storage class | Keyword    |
+| ------------- | ---------- |
+| Automatic     | `auto`     |
+| Register      | `register` |
+| Static        | `static`   |
+| External      | `extern`   |
 
-C has four traditional storage class specifiers that you should know for interviews:
-
-|Storage class|Keyword|
-|---|---|
-|Automatic|`auto`|
-|Register|`register`|
-|Static|`static`|
-|External|`extern`|
+#### Difference Between Scope and Storage Classes
+**Scope** defines where a variable can be used, and **storage classes** define how long it lasts and where it's stored.
 
 Let's understand each one with programs.
-
 # 2. Automatic Storage Class (`auto`)
 
 This is the default storage class for local variables.
-
 ### Example
 c
 ```
@@ -43,124 +37,95 @@ text
 ```
 10
 ```
+
 Here:
 - `auto` means automatic local variable.
 - Scope: Block scope.
 - Lifetime: Until execution leaves the block.
-- Default value: Indeterminate (not automatically zero).
+- Default value: Garbage value (not automatically zero).
 - Storage duration: Automatic.
-
-Important interview point:
-You don't need to write `auto` explicitly. Local variables declared without a storage class specifier are automatic by default.
-
-c
-
-```
-int main()
-{
-    int x = 10;       // Same as auto int x = 10
-    auto int y = 20;
-
-    return 0;
-}
-```
-
-Both `x` and `y` are automatic variables.
-
 # 3. Register Storage Class (`register`)
 
 The `register` keyword suggests that the compiler may store a variable in a CPU register for faster access.
-
 ### Example
-
-c
-
-Output:
-
-text
-
+```c
+int main() 
+{
+  register int counter = 0;
+  printf("Counter: %d\n", counter);
+  return 0;
+}
 ```
-10
-```
-
 Important properties:
-
 - Scope: Block scope.
 - Lifetime: Until the block execution ends.
-- Default value: Indeterminate.
+- Default value: Garbage.
 - Storage duration: Automatic.
 - Compiler may ignore the register suggestion.
 - You cannot apply the unary address-of operator (`&`) to a variable declared with `register`.
 
-### Interview question: Why can't we use `&` with register variables?
-
+#### Why can't we use `&` with register variables?
 Because C does not allow you to take the address of an object declared with the `register` storage class specifier.
 
 Example:
-
-c
-
 ```
 int main()
 {
     register int x = 10;
-
     printf("%p", (void *)&x); // Compilation constraint violation
-
     return 0;
 }
 ```
 
-2-year experience interview tip: Don't say that a register variable is guaranteed to be stored in a CPU register. The compiler decides whether to honor the suggestion.
+Important: Don't say that a register variable is guaranteed to be stored in a CPU register. The compiler decides whether to honor the suggestion.
 
 # 4. Static Storage Class (`static`)
 
-Very important for interviews
-
-The `static` keyword is one of the most frequently asked C interview topics.
-
+Very important:
 It has two important uses:
-
-1. Static local variables.
-2. Static global variables.
+- **Static local variables** keep their value between function calls.
+- **Static global variables/functions** are not visible outside their file.
 
 Let's understand both separately.
-
-## A. Static local variable
-
+## Static local variable
 A static local variable retains its value between function calls.
-
 ### Example
 
-c
+```c
+void count() 
+{
+  static int myNum = 0; // Keeps its value between calls
+  myNum++;
+  printf("num = %d\n", myNum);
+}
 
-Output:
+int main() 
+{
+  count();
+  count();
+  count();
+  return 0;
+}
+```
 
-text
+Result:
 
 ```
-1
-2
-3
+num = 1
+num = 2
+num = 3
 ```
-
 ### Why does this happen?
 
 Normally, local variables are created with automatic storage duration.
 
 But when we declare a local variable as `static`:
-
 - Its scope remains local to the function.
-    
 - Its lifetime becomes the entire execution of the program.
-    
 - It is initialized only once.
-    
 - It retains its value between function calls.
-    
 - If not explicitly initialized, its initial value is zero.
-    
-
+  
 Look at this comparison:
 
 | Property                     | Normal local      | Static local             |
