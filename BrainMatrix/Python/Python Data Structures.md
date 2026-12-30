@@ -36,3 +36,34 @@ A list can contain different data types:
 data = [25, 30.5, "Sensor", True]
 ```
 
+# List Modification
+
+## Adding elements – `append()`
+Syntax:
+```
+list_name.append(value)
+```
+`append()` always adds the new element at the end of the list.
+
+## Adding elements – `insert()`
+If you want to add an element at a particular position
+Syntax:
+```
+list_name.add(index, value)
+```
+
+## Removing elements – `remove()`
+If you want to remove a value from the list
+Syntax:
+```
+list_name.remove(value)
+```
+`remove()` searches for the specified value and removes its first occurrence.
+
+## Removing elements – `pop()`
+`pop()` removes an element using its index.
+Syntax:
+```
+list_name.pop(index)
+```
+
