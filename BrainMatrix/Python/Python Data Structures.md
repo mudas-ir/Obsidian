@@ -36,23 +36,23 @@ A list can contain different data types:
 data = [25, 30.5, "Sensor", True]
 ```
 
-# List Modification
+## List Modification
 
-## Adding elements – `append()`
+### Adding elements – `append()`
 Syntax:
 ```
 list_name.append(value)
 ```
 `append()` always adds the new element at the end of the list.
 
-## Adding elements – `insert()`
+### Adding elements – `insert()`
 If you want to add an element at a particular position
 Syntax:
 ```
 list_name.add(index, value)
 ```
 
-## Removing elements – `remove()`
+### Removing elements – `remove()`
 If you want to remove a value from the list
 Syntax:
 ```
@@ -60,10 +60,17 @@ list_name.remove(value)
 ```
 `remove()` searches for the specified value and removes its first occurrence.
 
-## Removing elements – `pop()`
+### Removing elements – `pop()`
 `pop()` removes an element using its index.
 Syntax:
 ```
 list_name.pop(index)
 ```
+
+# Tuples
+
+## What is a Tuple?
+A tuple is a data structure used to store multiple values in a single variable.
+It is similar to a list, but there is one important difference:
+**A tuple cannot be modified after it is created.**
 
