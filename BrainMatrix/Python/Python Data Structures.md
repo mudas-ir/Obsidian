@@ -152,3 +152,58 @@ sensor_data.pop("DHT11")
 print(sensor_data)
 ```
 
+## Accessing all keys
+Python provides the `keys()` method.
+```
+sensor_data = {
+    "LM35": 25.5,
+    "DHT11": 30.0,
+    "BMP280": 32.5
+}
+
+print(sensor_data.keys())
+```
+Output:
+```
+dict_keys(['LM35', 'DHT11', 'BMP280'])
+```
+
+## Accessing all values
+Use the `values()` method.
+```
+print(sensor_data.values())
+```
+Output:
+```
+dict_values([25.5, 30.0, 32.5])
+```
+
+## Accessing keys using a `for` loop
+```
+for sensor in sensor_data:
+    print(sensor)
+```
+Output:
+```
+LM35
+DHT11
+BMP280
+```
+When you loop directly through a dictionary, Python gives you its keys.
+
+## Accessing keys and values together
+Use the `items()` method.
+```
+for sensor, temperature in sensor_data.items():
+    print(sensor, ":", temperature)
+```
+Output:
+```
+LM35 : 25.5
+DHT11 : 30.0
+BMP280 : 32.5
+```
+Here:
+- `sensor` receives the key.
+- `temperature` receives the corresponding value.
+
