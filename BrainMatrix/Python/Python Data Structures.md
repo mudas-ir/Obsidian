@@ -90,5 +90,17 @@ What is a Dictionary?
 	A dictionary stores information in **key-value pairs**.
 
 Syntax:
-dictinary_name = { Key : value, Key : value, Key : value, ............}
+my_dict = {
+    "key1": "value1",
+    "key2": "value2",
+    "key3": "value3"
+}
+
+Example:
+student = {
+    "name": "John",
+    "age": 20,
+    "grade": "A"
+}
+
 
