@@ -116,3 +116,39 @@ student = {
 thisdict = dict(name = "Mudassir", age = 25, country = "Norway")  
 print(thisdict)
 ```
+
+## Accessing Dictionary Values
+```
+sensor_data = {
+    "LM35": 30.5,
+    "DHT11": 32.0,
+    "DS18B20": 28.5
+}
+
+print(sensor_data["LM35"])
+print(sensor_data["DHT11"])
+```
+
+## Modifying Dictionary Values
+```
+sensor_data["LM35"] = 35.0
+
+print(sensor_data)
+```
+
+## Adding a New Element
+Simply assign a value to a new key.
+```
+sensor_data["BMP280"] = 29.5
+
+print(sensor_data)
+```
+
+## Removing an Element
+Use `pop()` with the key.
+```
+sensor_data.pop("DHT11")
+
+print(sensor_data)
+```
+
