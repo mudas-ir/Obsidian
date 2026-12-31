@@ -74,3 +74,21 @@ A tuple is a data structure used to store multiple values in a single variable.
 It is similar to a list, but there is one important difference:
 **A tuple cannot be modified after it is created.**
 
+Why?
+Because tuples are **immutable**.
+Immutable means their elements cannot be changed after creation.
+## Creating a Tuple
+```
+temperatures = (25, 30, 35, 40)
+```
+Notice the difference:
+- Lists use square brackets `[]`.
+- Tuples use parentheses `()`.
+
+# Dictionaries
+What is a Dictionary?
+	A dictionary stores information in **key-value pairs**.
+
+Syntax:
+dictinary_name = { Key : value, Key : value, Key : value, ............}
+
