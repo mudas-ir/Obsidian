@@ -106,5 +106,7 @@ student = {
 - We can access Dictionary values using there keys
 - Dictionary items are ordered, changeable, and do not allow duplicates.
 - Dictionaries are written with curly brackets, and have keys and values.
-- 
+- When we say that dictionaries are ordered, it means that the items have a defined order, and that order will not change.
+- Dictionaries are changeable, meaning that we can change, add or remove items after the dictionary has been created.
+- Dictionaries cannot have two items with the same key, Duplicate values will overwrite existing values
 
