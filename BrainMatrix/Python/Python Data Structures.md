@@ -104,5 +104,7 @@ student = {
 }
 
 - We can access Dictionary values using there keys
+- Dictionary items are ordered, changeable, and do not allow duplicates.
+- Dictionaries are written with curly brackets, and have keys and values.
 - 
 
