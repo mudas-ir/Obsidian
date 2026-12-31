@@ -207,3 +207,5 @@ Here:
 - `sensor` receives the key.
 - `temperature` receives the corresponding value.
 
+# Functions
+
