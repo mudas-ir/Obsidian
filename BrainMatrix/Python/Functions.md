@@ -49,3 +49,36 @@ def my_function():
 ```
 The `pass` statement is often used when developing, allowing you to define the structure first and implement details later.
 
+## Default parameters
+```
+def calculate_power(voltage, current=2):
+    power = voltage * current
+    return power
+
+print(calculate_power(12))
+print(calculate_power(12, 3))
+```
+Output:
+```
+24
+36
+```
+
+## Keyword Arguments
+Python also allows us to pass arguments using parameter names.
+```
+def calculate_power(voltage, current):
+    power = voltage * current
+    return power
+
+result = calculate_power(current=3, voltage=12)
+
+print(result)
+```
+**Output:**
+```
+36
+```
+Notice something important:
+Although the function defines `voltage` first and `current` second, we passed `current` first.
+Python identifies the correct parameters by their names.
