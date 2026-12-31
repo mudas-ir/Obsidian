@@ -98,9 +98,9 @@ my_dict = {
 
 Example:
 student = {
-    "name": "John",
-    "age": 20,
-    "grade": "A"
+    "name": "Mudassir",
+    "age": 25,
+    "grade": "A+"
 }
 
 
